@@ -1,0 +1,6 @@
+CleanDF.csv
+*.parquet
+*.csv
+__pycache__/
+*.pyc
+.idea/
