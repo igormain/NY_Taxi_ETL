@@ -4,3 +4,4 @@ CleanDF.csv
 __pycache__/
 *.pyc
 .idea/
+logs/
